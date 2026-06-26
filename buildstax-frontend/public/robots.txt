@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /dashboard/
+Allow: /login
+Disallow: /api/
+
+Sitemap: https://buildstax.in/sitemap.xml

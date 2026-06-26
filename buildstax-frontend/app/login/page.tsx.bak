@@ -1,0 +1,22 @@
+"use client";
+
+import HeroSection from "@/components/HeroSection";
+import LoginForm from "@/components/LoginForm";
+
+const Login = () => {
+    return (
+        <div className="min-h-screen flex flex-col lg:flex-row">
+            {/* Left Hero Section */}
+            <div className="lg:w-1/2 lg:fixed lg:left-0 lg:top-0 lg:h-screen">
+                <HeroSection />
+            </div>
+
+            {/* Right Login Form */}
+            <div className="lg:w-1/2 lg:ml-auto">
+                <LoginForm />
+            </div>
+        </div>
+    );
+};
+
+export default Login;
